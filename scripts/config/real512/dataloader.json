@@ -1,0 +1,10 @@
+[
+ {"id": "real", "type": "local", "dataset_type": "image",
+  "instance_data_dir": "/workspace/qwen-real-lora/data/images",
+  "caption_strategy": "textfile", "metadata_backend": "discovery",
+  "resolution": 512, "resolution_type": "pixel_area", "crop": false, "repeats": 0,
+  "minimum_image_size": 128, "is_regularisation_data": false, "disable_multiline_split": true,
+  "text_embeds": "text", "cache_dir_vae": "/workspace/qwen-real-lora/cache/vae/real512"},
+ {"id": "text", "dataset_type": "text_embeds", "default": true, "type": "local",
+  "cache_dir": "/workspace/qwen-real-lora/cache/text"}
+]

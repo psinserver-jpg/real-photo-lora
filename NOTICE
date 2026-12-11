@@ -1,0 +1,8 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) 2026 Hangzhou Tongyi Laboratory Technology Co., Ltd. All Rights Reserved.
+
+Built with Qwen.
+
+Modification notice: weights/pytorch_lora_weights.safetensors is a LoRA adapter
+created by fine-tuning Qwen-Image-2.1 (https://huggingface.co/Qwen/Qwen-Image-2.1).
+It is a derivative work of the Qwen Materials and is distributed under the
+Qwen RESEARCH LICENSE AGREEMENT (see LICENSE) for non-commercial purposes only.
